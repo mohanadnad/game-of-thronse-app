@@ -12,7 +12,7 @@ class CharacterDesing extends StatelessWidget {
       margin: EdgeInsets.symmetric(horizontal: 10.w, vertical: 4.h),
       width: 168.w,
       height: 232.h,
-      decoration: BoxDecoration(borderRadius: BorderRadius.circular(20.r), color: Colors.black),
+      decoration: BoxDecoration(borderRadius: BorderRadius.circular(20.r), color: Colors.white),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

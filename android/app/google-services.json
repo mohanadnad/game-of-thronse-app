@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902269749383",
+    "project_id": "game-of-thrones-f2782",
+    "storage_bucket": "game-of-thrones-f2782.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902269749383:android:c7ce7b9913ee1ebd999022",
+        "android_client_info": {
+          "package_name": "com.example.game_of_thronse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYrky511CLNlryxrsQ_MCItFp-MroNanY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
