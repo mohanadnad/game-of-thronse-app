@@ -1,0 +1,41 @@
+
+# This file contains the fastlane.tools configuration
+# You can find the documentation at https://docs.fastlane.tools
+#
+# For a list of all available actions, check out
+#
+#     https://docs.fastlane.tools/actions
+#
+# For a list of all available plugins, check out
+#
+#     https://docs.fastlane.tools/plugins/available-plugins
+#
+
+# Uncomment the line if you want fastlane to automatically update itself
+# update_fastlane
+
+default_platform(:android)
+
+platform :android do
+  desc "Lane for Android Firebase App Distripution"
+  lane :firebase_distribution do
+    sh "flutter clean" 
+    sh "flutter build apk"
+   firebase_app_distribution(
+    app: "1:902269749383:android:c7ce7b9913ee1ebd999022",
+    firebase_cli_token: "1//035p5v4hmYP75CgYIARAAGAMSSQF-L9IrAvTmAPoqnAwy-T4XQ_FIrhmNp_9P4wYF72dqVkpgwfwxEVClmGbQOFCPPvD-PbUHmuwLVQ9b9Jh12tbCgGQvoumtHvo",
+    android_artifact_type: "APK",
+    android_artifact_path: "../build/app/outputs/flutter-apk/app-release.apk",
+    testers: "mohanadnadir0@gmail.com",
+    release_notes: "First FastLane Firebase Distribution by me"
+  )
+  end
+#   lane :increment_version do
+#   latest_release = firebase_app_distribution_get_latest_release(
+#     app: "1:902269749383:android:c7ce7b9913ee1ebd999022"
+#   )
+#   increment_version_code({ version_code: latest_release[:buildVersion].to_i + 1 })
+# end
+
+ 
+end
