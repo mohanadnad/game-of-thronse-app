@@ -23,7 +23,7 @@ platform :android do
     sh "flutter build apk"
    firebase_app_distribution(
     app: "1:902269749383:android:c7ce7b9913ee1ebd999022",
-    firebase_cli_token: "1//035p5v4hmYP75CgYIARAAGAMSSQF-L9IrAvTmAPoqnAwy-T4XQ_FIrhmNp_9P4wYF72dqVkpgwfwxEVClmGbQOFCPPvD-PbUHmuwLVQ9b9Jh12tbCgGQvoumtHvo",
+    firebase_cli_token: ENV["FIREBASE_CLI_TOKEN"],
     android_artifact_type: "APK",
     android_artifact_path: "../build/app/outputs/flutter-apk/app-release.apk",
     testers: "mohanadnadir0@gmail.com",
